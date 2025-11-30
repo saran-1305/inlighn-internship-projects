@@ -1,0 +1,9 @@
+Network scan results for 10.205.173.0/24
+Scan time: 2025-11-28 17:06:52
+Total devices found: 3
+
+IP Address      MAC Address          Hostname
+------------------------------------------------------------
+10.205.173.165  28:d0:43:b4:85:31    sanjeevsaran
+10.205.173.167  f2:ee:47:69:c7:6e    Unknown
+10.205.173.28   80:47:86:73:ba:a2    Unknown
